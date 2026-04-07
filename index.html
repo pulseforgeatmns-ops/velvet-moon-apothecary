@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Velvet Moon Apothecary | Handcrafted Botanical Products</title>
+  <meta name="description" content="Handcrafted balms, tinctures, beard oils, and body butters made with intention. The Velvet Moon Apothecary — rooted in nature, steeped in craft.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Cinzel:wght@400;600&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="https://kit.fontawesome.com/818d0fde56.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+  <!-- GRAIN OVERLAY -->
+  <div class="grain"></div>
+
+  <!-- NAV -->
+  <header class="header" id="header">
+    <nav class="nav">
+      <a href="#" class="nav__logo">
+        <span class="nav__logo-moon">☽</span>
+        <span class="nav__logo-text">The Velvet Moon</span>
+      </a>
+      <ul class="nav__links">
+        <li><a href="#products" class="nav__link">Products</a></li>
+        <li><a href="#craft" class="nav__link">Our Craft</a></li>
+        <li><a href="#ingredients" class="nav__link">Ingredients</a></li>
+        <li><a href="#contact" class="nav__link nav__link--cta">Shop Now</a></li>
+      </ul>
+      <button class="nav__burger" id="burger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#products" class="mobile-nav__link" onclick="closeMobile()">Products</a>
+    <a href="#craft" class="mobile-nav__link" onclick="closeMobile()">Our Craft</a>
+    <a href="#ingredients" class="mobile-nav__link" onclick="closeMobile()">Ingredients</a>
+    <a href="#contact" class="mobile-nav__link mobile-nav__link--cta" onclick="closeMobile()">Shop Now</a>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__bg-text">APOTHECARY</div>
+    <div class="hero__content">
+      <div class="hero__eyebrow">✦ Handcrafted with Intention ✦</div>
+      <h1 class="hero__headline">
+        The Velvet Moon<br>
+        <em>Apothecary</em>
+      </h1>
+      <p class="hero__sub">
+        Small-batch botanical skincare rooted in ancient wisdom. Every balm, tincture, and oil is handcrafted with ethically sourced ingredients and made with care — never rushed, never mass-produced.
+      </p>
+      <div class="hero__actions">
+        <a href="#products" class="btn btn--primary">Explore the Collection</a>
+        <a href="#craft" class="btn btn--ghost">Our Story</a>
+      </div>
+      <div class="hero__runes">✦ &nbsp;&nbsp; ☽ &nbsp;&nbsp; ✦</div>
+    </div>
+    <div class="hero__candles">
+      <div class="hero__candle hero__candle--1">
+        <div class="candle__flame"></div>
+        <div class="candle__body"></div>
+      </div>
+      <div class="hero__candle hero__candle--2">
+        <div class="candle__flame"></div>
+        <div class="candle__body candle__body--tall"></div>
+      </div>
+      <div class="hero__candle hero__candle--3">
+        <div class="candle__flame"></div>
+        <div class="candle__body candle__body--short"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAGLINE STRIP -->
+  <div class="strip">
+    <div class="strip__inner">
+      <span>✦ Small Batch</span>
+      <span class="strip__dot">·</span>
+      <span>☽ Ethically Sourced</span>
+      <span class="strip__dot">·</span>
+      <span>✦ Handcrafted</span>
+      <span class="strip__dot">·</span>
+      <span>☽ No Harsh Chemicals</span>
+      <span class="strip__dot">·</span>
+      <span>✦ Made with Intention</span>
+    </div>
+  </div>
+
+  <!-- PRODUCTS -->
+  <section class="products" id="products">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-eyebrow">✦ The Collection ✦</div>
+        <h2 class="section-title">Crafted for Body & Spirit</h2>
+        <p class="section-sub">Each product is named, blended, and bottled by hand in small batches.</p>
+      </div>
+
+      <div class="products__grid">
+
+        <div class="product-card">
+          <div class="product-card__img-wrap">
+            <img src="./assets/beard_oil_product_img.png" alt="Shadow Grove Beard Oil" class="product-card__img">
+            <div class="product-card__overlay">
+              <span class="product-card__overlay-text">Shadow Grove Beard Oil</span>
+            </div>
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__category">Beard Care</span>
+            <h3 class="product-card__name">Shadow Grove Beard Oil</h3>
+            <p class="product-card__desc">A dark, woodsy blend crafted to soften, condition, and tame — with a scent that lingers like campfire smoke and cedar at dusk. 1.8 oz.</p>
+            <div class="product-card__footer">
+              <span class="product-card__price">$18</span>
+              <a href="#contact" class="btn btn--sm btn--amber">Order Now</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-card__img-wrap">
+            <img src="assets/Body Butter.png" alt="Odin's Spirit Body Butter" class="product-card__img">
+            <div class="product-card__overlay">
+              <span class="product-card__overlay-text">Odin's Spirit Body Butter</span>
+            </div>
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__category">Body Care</span>
+            <h3 class="product-card__name">Odin's Spirit Body Butter</h3>
+            <p class="product-card__desc">Rich cacao butter, shea, and jojoba melt into skin like a second layer — deeply nourishing and grounding. Handcrafted with love. 1.9 oz.</p>
+            <div class="product-card__footer">
+              <span class="product-card__price">$22</span>
+              <a href="#contact" class="btn btn--sm btn--amber">Order Now</a>
+            </div>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-card__img-wrap">
+            <img src="assets/Shadow Grove Soap.png" alt="Shadow Grove Soap" class="product-card__img">
+            <div class="product-card__overlay">
+              <span class="product-card__overlay-text">Shadow Grove Soap</span>
+            </div>
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__category">Body Care</span>
+            <h3 class="product-card__name">Shadow Grove Soap</h3>
+            <p class="product-card__desc">Rich cacao butter, shea, and jojoba melt into skin like a second layer — deeply nourishing and grounding. Handcrafted with love. 1.9 oz.</p>
+            <div class="product-card__footer">
+              <span class="product-card__price">$22</span>
+              <a href="#contact" class="btn btn--sm btn--amber">Order Now</a>
+            </div>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-card__img-wrap">
+            <img src="assets/Hecates Brew Candle.png" alt="Hecates Brew Candle" class="product-card__img">
+            <div class="product-card__overlay">
+              <span class="product-card__overlay-text">Hecates Brew Candle</span>
+            </div>
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__category">Body Care</span>
+            <h3 class="product-card__name">Hecates Brew Candle</h3>
+            <p class="product-card__desc">Rich cacao butter, shea, and jojoba melt into skin like a second layer — deeply nourishing and grounding. Handcrafted with love. 1.9 oz.</p>
+            <div class="product-card__footer">
+              <span class="product-card__price">$22</span>
+              <a href="#contact" class="btn btn--sm btn--amber">Order Now</a>
+            </div>
+          </div>
+        </div>      
+
+      </div>
+    </div>
+  </section>
+
+  <!-- OUR CRAFT -->
+  <section class="craft" id="craft">
+    <div class="container craft__inner">
+      <div class="craft__text">
+        <div class="section-eyebrow">✦ Our Story ✦</div>
+        <h2 class="section-title section-title--left">Made by hand.<br>Made with heart.</h2>
+        <p class="craft__para">The Velvet Moon Apothecary was born from a deep love of plants, ritual, and the belief that what we put on our bodies matters. Every product starts with a vision — a scent, a feeling, an intention — and is blended by hand in small batches.</p>
+        <p class="craft__para">We source our botanicals ethically, avoid synthetic fillers, and never test on animals. What you receive is exactly what nature intended — just concentrated, crafted, and ready for you.</p>
+        <div class="craft__values">
+          <div class="craft__value">
+            <span class="craft__value-icon">☽</span>
+            <div>
+              <strong>Small batch always</strong>
+              <p>Never mass produced. Every batch is mixed, poured, and labeled by hand.</p>
+            </div>
+          </div>
+          <div class="craft__value">
+            <span class="craft__value-icon">✦</span>
+            <div>
+              <strong>No synthetic fillers</strong>
+              <p>Pure ingredients only. Nothing artificial, nothing unnecessary.</p>
+            </div>
+          </div>
+          <div class="craft__value">
+            <span class="craft__value-icon">☽</span>
+            <div>
+              <strong>Made with intention</strong>
+              <p>Each product is created mindfully — the energy you make things with matters.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="craft__visual">
+        <div class="craft__img-block">
+          <img src="./assets/Body Butter.png" alt="Odin's Spirit ingredients" class="craft__img">
+          <div class="craft__ingredient-card">
+            <p class="craft__ingredient-title">Odin's Spirit contains:</p>
+            <ul class="craft__ingredient-list">
+              <li>✦ Theobroma Cacao (Cocoa) Seed Butter</li>
+              <li>✦ Butyrospermum Parkii (Shea) Butter</li>
+              <li>✦ Simmondsia Chinensis (Jojoba) Seed Oil</li>
+              <li>✦ Prunus Amygdalus (Sweet Almond) Oil</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INGREDIENTS PHILOSOPHY -->
+  <section class="ingredients" id="ingredients">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-eyebrow">✦ What Goes In ✦</div>
+        <h2 class="section-title">Ingredients you can pronounce</h2>
+        <p class="section-sub">No mystery chemicals. No synthetic fragrances. Just plants, oils, and butters doing what they do best.</p>
+      </div>
+      <div class="ingredients__grid">
+        <div class="ingredient">
+          <div class="ingredient__icon">🌿</div>
+          <h3 class="ingredient__name">Shea Butter</h3>
+          <p class="ingredient__desc">Deeply moisturizing. Rich in vitamins A and E. Soothes dry, irritated skin.</p>
+        </div>
+        <div class="ingredient">
+          <div class="ingredient__icon">🍫</div>
+          <h3 class="ingredient__name">Cacao Butter</h3>
+          <p class="ingredient__desc">Melts at body temperature. Locks in moisture and leaves skin silky smooth.</p>
+        </div>
+        <div class="ingredient">
+          <div class="ingredient__icon">🌱</div>
+          <h3 class="ingredient__name">Jojoba Oil</h3>
+          <p class="ingredient__desc">Mimics the skin's natural sebum. Balances oil production. Great for beards.</p>
+        </div>
+        <div class="ingredient">
+          <div class="ingredient__icon">🌾</div>
+          <h3 class="ingredient__name">Sweet Almond Oil</h3>
+          <p class="ingredient__desc">Light, nourishing, and packed with omega fatty acids. Absorbs without grease.</p>
+        </div>
+        <div class="ingredient">
+          <div class="ingredient__icon">🍃</div>
+          <h3 class="ingredient__name">Botanical Herbs</h3>
+          <p class="ingredient__desc">Carefully selected dried botanicals infused into carrier oils for added benefit.</p>
+        </div>
+        <div class="ingredient">
+          <div class="ingredient__icon">🌸</div>
+          <h3 class="ingredient__name">Essential Oils</h3>
+          <p class="ingredient__desc">Pure, steam-distilled essential oils for scent and therapeutic properties.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT / ORDER -->
+  <section class="contact" id="contact">
+    <div class="container contact__inner">
+      <div class="contact__text">
+        <div class="section-eyebrow">✦ Get in Touch ✦</div>
+        <h2 class="contact__headline">Ready to place an order?</h2>
+        <p class="contact__sub">All products are made to order. Reach out to check availability, request custom scents, or place an order. We'll get back to you within 24 hours.</p>
+        <div class="contact__details">
+          <a href="mailto:hello@velvetmoonapothecary.com" class="contact__detail">
+            <i class="fa-regular fa-envelope"></i>
+            hello@velvetmoonapothecary.com
+          </a>
+          <a href="https://instagram.com" class="contact__detail" target="_blank">
+            <i class="fa-brands fa-instagram"></i>
+            @velvetmoonapothecary
+          </a>
+        </div>
+        <div class="contact__note">
+          <span>✦</span>
+          Custom orders and gift sets available on request
+        </div>
+      </div>
+      <form class="contact-form" onsubmit="handleSubmit(event)">
+        <div class="contact-form__field">
+          <label>Your name</label>
+          <input type="text" placeholder="Your name" required>
+        </div>
+        <div class="contact-form__field">
+          <label>Email address</label>
+          <input type="email" placeholder="your@email.com" required>
+        </div>
+        <div class="contact-form__field">
+          <label>I'm interested in...</label>
+          <select>
+            <option value="">Select a product...</option>
+            <option>Shadow Grove Beard Oil</option>
+            <option>Odin's Spirit Body Butter</option>
+            <option>Botanical Tinctures (notify me)</option>
+            <option>Healing Salves & Balms (notify me)</option>
+            <option>Custom / Gift Set</option>
+          </select>
+        </div>
+        <div class="contact-form__field">
+          <label>Message</label>
+          <textarea rows="4" placeholder="Tell us what you're looking for, any custom requests, or questions..."></textarea>
+        </div>
+        <button type="submit" class="btn btn--primary btn--full">Send Message ✦</button>
+        <div class="contact-form__success" id="formSuccess">
+          <span>☽</span> Thank you — we'll be in touch soon.
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__logo">
+        <span class="footer__moon">☽</span>
+        <div>
+          <strong class="footer__name">The Velvet Moon Apothecary</strong>
+          <span class="footer__tagline">Handcrafted botanical products, made with intention</span>
+        </div>
+      </div>
+      <div class="footer__divider"></div>
+      <div class="footer__bottom">
+        <span class="footer__copy">© 2026 The Velvet Moon Apothecary · All rights reserved</span>
+        <span class="footer__credit">Site by <a href="https://pulseforgeatmns-ops.github.io/freelance-portfolio">Jacob Maynard</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Sticky nav
+    const header = document.getElementById('header');
+    window.addEventListener('scroll', () => {
+      header.classList.toggle('scrolled', window.scrollY > 40);
+    });
+
+    // Burger
+    const burger = document.getElementById('burger');
+    const mobileNav = document.getElementById('mobileNav');
+    burger.addEventListener('click', () => {
+      burger.classList.toggle('open');
+      mobileNav.classList.toggle('open');
+    });
+    function closeMobile() {
+      burger.classList.remove('open');
+      mobileNav.classList.remove('open');
+    }
+
+    // Scroll reveal
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((e, i) => {
+        if (e.isIntersecting) {
+          setTimeout(() => e.target.classList.add('revealed'), i * 100);
+        }
+      });
+    }, { threshold: 0.08 });
+
+    document.querySelectorAll('.product-card, .craft__value, .ingredient').forEach(el => observer.observe(el));
+
+    // Form
+    function handleSubmit(e) {
+      e.preventDefault();
+      document.getElementById('formSuccess').classList.add('visible');
+      e.target.reset();
+    }
+  </script>
+
+</body>
+</html>
